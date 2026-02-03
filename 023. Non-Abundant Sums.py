@@ -1,3 +1,4 @@
+
 from sympy import divisors
 
 def is_abundant(n):
@@ -25,4 +26,5 @@ for n in range(1,28124):
     ALL_NUM.append(n)
 
 l = list(set(ALL_NUM) - set(NUM_SUM_ABUNDANT))
+
 print(sum(l))

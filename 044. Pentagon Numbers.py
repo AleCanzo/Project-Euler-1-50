@@ -1,4 +1,5 @@
 
+
 N=10000
 
 list_pentagon = []
@@ -15,4 +16,5 @@ for x in list_pentagon:
             
 
     
+
     

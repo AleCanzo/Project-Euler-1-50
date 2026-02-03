@@ -1,4 +1,5 @@
 
+
 def is_pandigital(s):
     l = list(map(int,s))
     for n in range(1,9):
@@ -23,5 +24,6 @@ for n in range(1,10000):
     if is_pandigital(s):
         if int(s) > max:
             max = int(s)
+
 
 print(max)    

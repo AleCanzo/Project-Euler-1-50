@@ -1,3 +1,4 @@
+
 import numpy as np
 
 
@@ -18,4 +19,5 @@ for w in l:
     if is_triang(value):
         count = count + 1
         
+
 print(count)

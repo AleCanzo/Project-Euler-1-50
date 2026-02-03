@@ -1,3 +1,4 @@
+
 l=[]
 
 for n in range(2,1000000):
@@ -14,5 +15,6 @@ for n in range(2,1000000):
 sum=0
 for n in l:
     sum=sum+n
+
 
 print(sum)

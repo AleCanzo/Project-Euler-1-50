@@ -1,3 +1,4 @@
+
 from sympy import *
 #Nella lista l metto tutti i primi che dividono n, L è il dizionario di tutte le liste l
 L={}

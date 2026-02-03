@@ -1,3 +1,4 @@
+
 def len_cycle(n):
         couples_q_r = []
         list_r = []

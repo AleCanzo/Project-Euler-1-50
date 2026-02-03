@@ -1,3 +1,4 @@
+
 T=[]
 P=[]
 H=[]
@@ -11,3 +12,4 @@ for x in T:
     if x in P:
         if x in H:
             print(x)
+

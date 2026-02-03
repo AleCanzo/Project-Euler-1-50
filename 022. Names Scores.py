@@ -1,3 +1,4 @@
+
 import numpy as np
 
 l=np.loadtxt("names.txt", dtype=str, delimiter=',')

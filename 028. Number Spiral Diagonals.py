@@ -1,3 +1,4 @@
+
 import numpy as np
     
 def move_right(M,x,y,n,N):
@@ -68,7 +69,7 @@ def spiral_matrix(M,x,y,n,N):
     
 
 
-N=10
+N=1001
 M=np.zeros((N,N), dtype=int)
 
 #center
@@ -87,5 +88,5 @@ for i in range(N):
 for i in range(N):
     sum=sum+M[(N-1)-i][i]
 
-#print(sum-1)
-print(M)
+print(sum-1)
+
